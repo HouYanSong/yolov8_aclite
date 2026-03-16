@@ -1,0 +1,2 @@
+# yolov8_aclite
+本项目在昇腾310上基于ACLLite实现YOLOv8目标检测模型C++高性能部署及ByteTrack跟踪。
