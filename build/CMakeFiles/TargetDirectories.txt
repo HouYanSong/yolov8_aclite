@@ -1,0 +1,5 @@
+/root/workspace/yolov8_acldllib/build/CMakeFiles/yolov8Infer.dir
+/root/workspace/yolov8_acldllib/build/CMakeFiles/bytetrack.dir
+/root/workspace/yolov8_acldllib/build/CMakeFiles/main.dir
+/root/workspace/yolov8_acldllib/build/CMakeFiles/edit_cache.dir
+/root/workspace/yolov8_acldllib/build/CMakeFiles/rebuild_cache.dir

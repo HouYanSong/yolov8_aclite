@@ -1,0 +1,2 @@
+/usr/bin/ar qc libyolov8Infer.a CMakeFiles/yolov8Infer.dir/src/yolov8Infer.cpp.o
+/usr/bin/ranlib libyolov8Infer.a

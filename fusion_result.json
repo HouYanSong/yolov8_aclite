@@ -1,0 +1,158 @@
+{
+    "session_and_graph_id_0_0": {
+        "graph_fusion": {
+            "AConv2dMulFusion": {
+                "effect_times": "0",
+                "match_times": "77"
+            },
+            "ARefreshCubeC0FusionPass": {
+                "effect_times": "0",
+                "match_times": "84"
+            },
+            "ASoftmaxFusionPass": {
+                "effect_times": "0",
+                "match_times": "1"
+            },
+            "ConcatTileFusionPass": {
+                "effect_times": "0",
+                "match_times": "17"
+            },
+            "ConstToAttrPass": {
+                "effect_times": "4",
+                "match_times": "4"
+            },
+            "ConstToAttrStridedSliceV2Fusion": {
+                "effect_times": "2",
+                "match_times": "2"
+            },
+            "Conv2DFixPipeToExtendConv2DFusionPass": {
+                "effect_times": "0",
+                "match_times": "84"
+            },
+            "Conv2dToConv2dV2FusionPass": {
+                "effect_times": "0",
+                "match_times": "84"
+            },
+            "ConvConcatFusionPass": {
+                "effect_times": "0",
+                "match_times": "17"
+            },
+            "ConvFormatRefreshFusionPass": {
+                "effect_times": "0",
+                "match_times": "84"
+            },
+            "ConvToFullyConnectionFusionPass": {
+                "effect_times": "0",
+                "match_times": "84"
+            },
+            "ConvWeightCompressFusionPass": {
+                "effect_times": "0",
+                "match_times": "84"
+            },
+            "CubeTransFixpipeFusionPass": {
+                "effect_times": "0",
+                "match_times": "7"
+            },
+            "FIXPIPEAPREQUANTFUSIONPASS": {
+                "effect_times": "0",
+                "match_times": "84"
+            },
+            "FIXPIPEFUSIONPASS": {
+                "effect_times": "0",
+                "match_times": "84"
+            },
+            "FixPipeAbilityProcessPass": {
+                "effect_times": "84",
+                "match_times": "84"
+            },
+            "MulAddFusionPass": {
+                "effect_times": "0",
+                "match_times": "24"
+            },
+            "MulSquareFusionPass": {
+                "effect_times": "0",
+                "match_times": "78"
+            },
+            "RealDiv2MulsFusionPass": {
+                "effect_times": "1",
+                "match_times": "1"
+            },
+            "RemoveCastFusionPass": {
+                "effect_times": "0",
+                "match_times": "172"
+            },
+            "ReshapeTransposeFusionPass": {
+                "effect_times": "0",
+                "match_times": "1"
+            },
+            "SoftmaxFusionPass": {
+                "effect_times": "0",
+                "match_times": "1"
+            },
+            "SplitConvConcatFusionPass": {
+                "effect_times": "0",
+                "match_times": "17"
+            },
+            "StridedSliceRemovePass": {
+                "effect_times": "0",
+                "match_times": "2"
+            },
+            "SubFusionPass": {
+                "effect_times": "0",
+                "match_times": "2"
+            },
+            "TransdataCastFusionPass": {
+                "effect_times": "0",
+                "match_times": "93"
+            },
+            "TransdataFz2FzgFusionPass": {
+                "effect_times": "0",
+                "match_times": "9"
+            },
+            "TransdataFzg2FzFusionPass": {
+                "effect_times": "0",
+                "match_times": "9"
+            },
+            "TransposedUpdateFusionPass": {
+                "effect_times": "2",
+                "match_times": "2"
+            },
+            "V200NotRequantFusionPass": {
+                "effect_times": "0",
+                "match_times": "14"
+            },
+            "ZConcatDFusionPass": {
+                "effect_times": "0",
+                "match_times": "17"
+            },
+            "ZSplitVDFusionPass": {
+                "effect_times": "0",
+                "match_times": "8"
+            },
+            "ZSplitVDFusionPassV2": {
+                "effect_times": "8",
+                "match_times": "8"
+            },
+            "ZSplitVFusionPass": {
+                "effect_times": "0",
+                "match_times": "8"
+            },
+            "softmaxTransFusionPass": {
+                "effect_times": "0",
+                "match_times": "1"
+            }
+        },
+        "ub_fusion": {
+            "TbeConvSigmoidMulQuantFusionPass": {
+                "effect_times": "77",
+                "match_times": "77",
+                "repository_hit_times": "0"
+            },
+            "TbeMultiOutputFusionPass": {
+                "effect_times": "1",
+                "match_times": "1",
+                "repository_hit_times": "0"
+            }
+        }
+    }
+}
